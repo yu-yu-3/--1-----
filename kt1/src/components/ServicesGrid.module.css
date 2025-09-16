@@ -1,0 +1,20 @@
+.services-grid {
+  display: flex;            /* обязательно flex */
+  height: 105px;            /* фиксированная высота */
+  margin: 0;
+  padding: 0;
+}
+
+.service {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;    /* выравнивание по нижнему краю */
+  padding: 25px 12px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+.service-blue { background: #13366d; }
+.service-midblue { background: #2196f3; }
+.service-green { background: #71c6ae; }

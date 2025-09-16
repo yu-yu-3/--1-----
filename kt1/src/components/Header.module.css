@@ -1,0 +1,39 @@
+.header {
+  background: #ffe9af;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 45px;
+}
+
+.logo {
+  height: 54px;
+  margin-right: 10px;
+}
+
+.nav-list {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  font-size: 1.1rem;
+  color: #36413e;
+  margin: 0;
+  padding: 0;
+}
+
+.login-btn {
+  background: #fcb900;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 10px 32px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.login-btn:hover {
+  background: #f5a623;
+}

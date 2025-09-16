@@ -1,0 +1,24 @@
+.hero-section {
+  background: #ffe9af;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 42px 65px 12px 65px;
+}
+
+.shop-title {
+  font-size: 2.1rem;
+  font-weight: 600;
+  margin-bottom: 22px;
+  color: #303952;
+  margin-top: 0;
+}
+
+.hero-text {
+  font-size: 1.07rem;
+  color: #555;
+}
+
+.dino-img {
+  height: 172px;
+}
